@@ -107,6 +107,19 @@ GraMRAG is a graph memory-guided multi-agent RAG framework that leverages **mult
 </div>
 <!-- GraMRAG -->
 
+<!-- OneGoal -->
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='../images/OneGoal.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+**OneGoal: Personalized Short Video Ad Creation Aligned with Business Goals**
+
+Qingxuan Sun<sup>&#42;</sup>, Chen Zuo<sup>&#42;</sup>, **Zhongyu Wang**<sup>&#42;</sup>, Jiayang Qiao, Qiuhao Qian, Songyan Cui
+
+[[**Paper**]](https://arxiv.org/abs/2612.19085)&nbsp;
+
+</div>
+</div>
+<!-- OneGoal -->
+
 <!-- MagSwinDiff -->
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TIM 2026</div><img src='../images/MagSwinDiff.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
