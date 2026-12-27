@@ -114,6 +114,8 @@ GraMRAG is a graph memory-guided multi-agent RAG framework that leverages **mult
 
 Qingxuan Sun<sup>&#42;</sup>, Chen Zuo<sup>&#42;</sup>, **Zhongyu Wang**<sup>&#42;</sup>, Jiayang Qiao, Qiuhao Qian, Songyan Cui
 
+OneGoal tailors short video ads to evolving audience preferences, combining business performance with fine-grained feedback on creative expressions to optimize personalized advertising strategies through reinforcement learning.
+
 [[**Paper**]](https://arxiv.org/abs/2612.19085)&nbsp;
 
 </div>
