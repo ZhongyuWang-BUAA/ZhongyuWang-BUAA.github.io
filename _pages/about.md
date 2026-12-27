@@ -60,6 +60,7 @@ MAPS transforms video advertising from retrieval-based recommendation into perso
 # 📝 Publications
 
 ## Main contributions
+*Equal contribution
 
 <!-- MDocRAG-RL -->
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACL 2026</div><img src='../images/MDocRAG-RL.jpg' alt="sym" width="100%"></div></div>
